@@ -1,7 +1,7 @@
 {
  "site": "Jaayal Ma Lii",
  "source": "https://jaayalmalii.khalam.app/annonces.json",
- "genere": "2026-11-30",
+ "genere": "2026-12-01",
  "classement": "premium, prioritaire, normale, puis la plus récente",
  "annonces": [
   {
@@ -139,42 +139,6 @@
    "fenetre": "mode",
    "etat": "",
    "details": {},
-   "urgent": false,
-   "anonyme": false,
-   "facture": "",
-   "urgent_jusqu": ""
-  },
-  {
-   "id": "collier-or-18k",
-   "niveau": "normale",
-   "type": "vente",
-   "cat": "dressing",
-   "sous": "Bijoux & montres",
-   "titre": "Collier en or 18 carats avec pendentif, 12 g",
-   "titre_wo": "Caaya wurus 18 carats ak pendentif, 12 g",
-   "quartier": "Sacré-Cœur",
-   "prix": 420000,
-   "unite": "",
-   "surface": "",
-   "desc": "Collier or 18 carats, 12 grammes, pendentif pierre bleue. Facture du bijoutier disponible. Remise en main propre uniquement.",
-   "photos": [
-    "collier-or.jpg"
-   ],
-   "tel": "+221 77 000 00 16",
-   "vendeur": "Mame Diarra N.",
-   "pro": false,
-   "jours": 14,
-   "depuis": "2026-11-16",
-   "expire": "2026-11-30",
-   "page": "https://jaayalmalii.khalam.app/a/collier-or-18k.html",
-   "image": "https://jaayalmalii.khalam.app/img/collier-or.jpg",
-   "whatsapp": "https://wa.me/221770000016?text=Bonjour,%20je%20vous%20contacte%20pour%20votre%20annonce%20Jaayal%20Ma%20Lii%20:%20Collier%20en%20or%2018%20carats%20avec%20pendentif,%2012%20g",
-   "fenetre": "mode",
-   "etat": "Neuf",
-   "details": {
-    "Or": "18 carats",
-    "Poids": "12 g"
-   },
    "urgent": false,
    "anonyme": false,
    "facture": "",
