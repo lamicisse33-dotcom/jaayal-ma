@@ -1,7 +1,7 @@
 {
  "site": "Jaayal Ma Lii",
  "source": "https://jaayalmalii.khalam.app/annonces.json",
- "genere": "2026-12-11",
+ "genere": "2026-12-12",
  "classement": "premium, prioritaire, normale, puis la plus récente",
  "annonces": [
   {
@@ -247,39 +247,6 @@
     "Chambres": "3",
     "Titre foncier": "Bail"
    },
-   "urgent": false,
-   "anonyme": false,
-   "facture": "",
-   "urgent_jusqu": ""
-  },
-  {
-   "id": "restaurant-ngor-cession",
-   "niveau": "normale",
-   "type": "vente",
-   "cat": "commerce",
-   "titre": "Cession de restaurant équipé — Ngor",
-   "titre_wo": "Jaay restaurant bu am lépp — Ngor",
-   "quartier": "Ngor",
-   "prix": 12000000,
-   "unite": "",
-   "surface": "80 m²",
-   "desc": "Restaurant de 40 couverts, cuisine équipée (fours, frigos, hotte), terrasse, clientèle existante. Cession du fonds, loyer 400 000 F/mois repris par l'acquéreur.",
-   "photos": [
-    "restaurant-ngor.jpg"
-   ],
-   "tel": "+221 77 000 00 10",
-   "vendeur": "Mariama C.",
-   "pro": false,
-   "jours": 30,
-   "depuis": "2026-11-11",
-   "expire": "2026-12-11",
-   "page": "https://jaayalmalii.khalam.app/a/restaurant-ngor-cession.html",
-   "image": "https://jaayalmalii.khalam.app/img/restaurant-ngor.jpg",
-   "whatsapp": "https://wa.me/221770000010?text=Bonjour,%20je%20vous%20contacte%20pour%20votre%20annonce%20Jaayal%20Ma%20Lii%20:%20Cession%20de%20restaurant%20équipé%20—%20Ngor",
-   "sous": "Vente",
-   "fenetre": "immobilier",
-   "etat": "",
-   "details": {},
    "urgent": false,
    "anonyme": false,
    "facture": "",
