@@ -1,7 +1,7 @@
 {
  "site": "Jaayal Ma Lii",
  "source": "https://jaayalmalii.khalam.app/annonces.json",
- "genere": "2026-12-12",
+ "genere": "2026-12-13",
  "classement": "premium, prioritaire, normale, puis la plus récente",
  "annonces": [
   {
@@ -210,42 +210,6 @@
     "Année": "2016",
     "Boîte": "Manuelle",
     "Carburant": "Diesel"
-   },
-   "urgent": false,
-   "anonyme": false,
-   "facture": "",
-   "urgent_jusqu": ""
-  },
-  {
-   "id": "maison-keur-massar",
-   "niveau": "normale",
-   "type": "vente",
-   "cat": "immobilier",
-   "titre": "Maison 3 chambres sur 150 m² — Keur Massar",
-   "titre_wo": "Kër 3 néeg ci 150 m² — Keur Massar",
-   "quartier": "Keur Massar",
-   "prix": 28000000,
-   "unite": "",
-   "surface": "150 m²",
-   "desc": "Maison basse, 3 chambres, salon, cuisine, cour carrelée, forage. Papiers en règle (bail). Quartier Keur Massar Nord, à 5 minutes de la route nationale.",
-   "photos": [
-    "maison-keur-massar.jpg"
-   ],
-   "tel": "+221 77 000 00 07",
-   "vendeur": "Ousmane F.",
-   "pro": false,
-   "jours": 30,
-   "depuis": "2026-11-12",
-   "expire": "2026-12-12",
-   "page": "https://jaayalmalii.khalam.app/a/maison-keur-massar.html",
-   "image": "https://jaayalmalii.khalam.app/img/maison-keur-massar.jpg",
-   "whatsapp": "https://wa.me/221770000007?text=Bonjour,%20je%20vous%20contacte%20pour%20votre%20annonce%20Jaayal%20Ma%20Lii%20:%20Maison%203%20chambres%20sur%20150%20m²%20—%20Keur%20Massar",
-   "sous": "Vente",
-   "fenetre": "immobilier",
-   "etat": "",
-   "details": {
-    "Chambres": "3",
-    "Titre foncier": "Bail"
    },
    "urgent": false,
    "anonyme": false,
