@@ -1,7 +1,7 @@
 {
  "site": "Jaayal Ma Lii",
  "source": "https://jaayalmalii.khalam.app/annonces.json",
- "genere": "2026-12-13",
+ "genere": "2026-12-14",
  "classement": "premium, prioritaire, normale, puis la plus récente",
  "annonces": [
   {
@@ -73,39 +73,6 @@
     "Étage": "2e",
     "Meublé": "Non"
    },
-   "urgent": false,
-   "anonyme": false,
-   "facture": "",
-   "urgent_jusqu": ""
-  },
-  {
-   "id": "boutique-sacre-coeur",
-   "niveau": "prioritaire",
-   "type": "location",
-   "cat": "commerce",
-   "titre": "Local commercial 40 m² sur grande route — Sacré-Cœur",
-   "titre_wo": "Bitik 40 m² ci mbedd bu mag — Sacré-Cœur",
-   "quartier": "Sacré-Cœur",
-   "prix": 350000,
-   "unite": "/ mois",
-   "surface": "40 m²",
-   "desc": "Local en rez-de-chaussée, vitrine sur la route, rideau métallique, compteur Senelec indépendant, toilettes. Idéal boutique, pharmacie ou agence.",
-   "photos": [
-    "boutique-sacre-coeur.jpg"
-   ],
-   "tel": "+221 77 000 00 05",
-   "vendeur": "Agence Teranga Immo",
-   "pro": true,
-   "jours": 30,
-   "depuis": "2026-11-13",
-   "expire": "2026-12-13",
-   "page": "https://jaayalmalii.khalam.app/a/boutique-sacre-coeur.html",
-   "image": "https://jaayalmalii.khalam.app/img/boutique-sacre-coeur.jpg",
-   "whatsapp": "https://wa.me/221770000005?text=Bonjour,%20je%20vous%20contacte%20pour%20votre%20annonce%20Jaayal%20Ma%20Lii%20:%20Local%20commercial%2040%20m²%20sur%20grande%20route%20—%20Sacré-Cœur",
-   "sous": "Location",
-   "fenetre": "immobilier",
-   "etat": "",
-   "details": {},
    "urgent": false,
    "anonyme": false,
    "facture": "",
