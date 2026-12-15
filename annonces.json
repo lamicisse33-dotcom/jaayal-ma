@@ -1,7 +1,7 @@
 {
  "site": "Jaayal Ma Lii",
  "source": "https://jaayalmalii.khalam.app/annonces.json",
- "genere": "2026-12-14",
+ "genere": "2026-12-15",
  "classement": "premium, prioritaire, normale, puis la plus récente",
  "annonces": [
   {
@@ -35,43 +35,6 @@
     "Chambres": "4",
     "Salles de bain": "3",
     "Titre foncier": "Oui"
-   },
-   "urgent": false,
-   "anonyme": false,
-   "facture": "",
-   "urgent_jusqu": ""
-  },
-  {
-   "id": "appart-mermoz-3p",
-   "niveau": "prioritaire",
-   "type": "location",
-   "cat": "immobilier",
-   "titre": "Appartement 3 pièces meublé — Mermoz",
-   "titre_wo": "Appartement 3 néeg bu am meubles — Mermoz",
-   "quartier": "Mermoz",
-   "prix": 450000,
-   "unite": "/ mois",
-   "surface": "95 m²",
-   "desc": "3e étage avec ascenseur, 2 chambres, salon, cuisine équipée, climatisation, balcon, parking. Eau et gardiennage inclus. Caution 2 mois.",
-   "photos": [
-    "appart-mermoz.jpg"
-   ],
-   "tel": "+221 77 000 00 03",
-   "vendeur": "Awa D.",
-   "pro": false,
-   "jours": 30,
-   "depuis": "2026-11-14",
-   "expire": "2026-12-14",
-   "page": "https://jaayalmalii.khalam.app/a/appart-mermoz-3p.html",
-   "image": "https://jaayalmalii.khalam.app/img/appart-mermoz.jpg",
-   "whatsapp": "https://wa.me/221770000003?text=Bonjour,%20je%20vous%20contacte%20pour%20votre%20annonce%20Jaayal%20Ma%20Lii%20:%20Appartement%203%20pièces%20meublé%20—%20Mermoz",
-   "sous": "Location",
-   "fenetre": "immobilier",
-   "etat": "",
-   "details": {
-    "Pièces": "3",
-    "Étage": "2e",
-    "Meublé": "Non"
    },
    "urgent": false,
    "anonyme": false,
