@@ -1,46 +1,9 @@
 {
  "site": "Jaayal Ma Lii",
  "source": "https://jaayalmalii.khalam.app/annonces.json",
- "genere": "2026-12-15",
+ "genere": "2026-12-16",
  "classement": "premium, prioritaire, normale, puis la plus récente",
  "annonces": [
-  {
-   "id": "villa-almadies-4ch",
-   "niveau": "premium",
-   "type": "vente",
-   "cat": "immobilier",
-   "titre": "Villa 4 chambres avec piscine — Almadies",
-   "titre_wo": "Kër bu rafet, 4 néeg ak piscine — Almadies",
-   "quartier": "Almadies",
-   "prix": 185000000,
-   "unite": "",
-   "surface": "450 m²",
-   "desc": "Villa R+1 sur 450 m², 4 chambres climatisées, 3 salles de bain, salon double, cuisine équipée, piscine, garage 2 voitures, groupe électrogène. Titre foncier. Visite sur rendez-vous.",
-   "photos": [
-    "villa-almadies.jpg"
-   ],
-   "tel": "+221 77 000 00 01",
-   "vendeur": "Agence Teranga Immo",
-   "pro": true,
-   "jours": 30,
-   "depuis": "2026-11-15",
-   "expire": "2026-12-15",
-   "page": "https://jaayalmalii.khalam.app/a/villa-almadies-4ch.html",
-   "image": "https://jaayalmalii.khalam.app/img/villa-almadies.jpg",
-   "whatsapp": "https://wa.me/221770000001?text=Bonjour,%20je%20vous%20contacte%20pour%20votre%20annonce%20Jaayal%20Ma%20Lii%20:%20Villa%204%20chambres%20avec%20piscine%20—%20Almadies",
-   "sous": "Vente",
-   "fenetre": "immobilier",
-   "etat": "",
-   "details": {
-    "Chambres": "4",
-    "Salles de bain": "3",
-    "Titre foncier": "Oui"
-   },
-   "urgent": false,
-   "anonyme": false,
-   "facture": "",
-   "urgent_jusqu": ""
-  },
   {
    "id": "mercedes-noire-fann",
    "niveau": "normale",
