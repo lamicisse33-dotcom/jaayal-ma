@@ -1,7 +1,7 @@
 {
  "site": "Jaayal Ma Lii",
  "source": "https://jaayalmalii.khalam.app/annonces.json",
- "genere": "2026-12-23",
+ "genere": "2026-12-24",
  "classement": "premium, prioritaire, normale, puis la plus récente",
  "annonces": [
   {
@@ -66,44 +66,6 @@
    "fenetre": "mode",
    "etat": "",
    "details": {},
-   "urgent": false,
-   "anonyme": false,
-   "facture": "",
-   "urgent_jusqu": ""
-  },
-  {
-   "id": "peugeot-308-ouakam",
-   "niveau": "normale",
-   "type": "vente",
-   "cat": "vehicule",
-   "titre": "Peugeot 308 2016 diesel",
-   "titre_wo": "Peugeot 308 2016 diesel",
-   "quartier": "Ouakam",
-   "prix": 4200000,
-   "unite": "",
-   "surface": "",
-   "desc": "308 diesel 2016, 160 000 km, boîte manuelle, climatisation, 4 vitres électriques. Quelques rayures sur le pare-chocs arrière. Visible à Ouakam.",
-   "photos": [
-    "peugeot-308.jpg"
-   ],
-   "tel": "+221 77 000 00 09",
-   "vendeur": "Pape M.",
-   "pro": false,
-   "jours": 37,
-   "depuis": "2026-11-15",
-   "expire": "2026-12-23",
-   "page": "https://jaayalmalii.khalam.app/a/peugeot-308-ouakam.html",
-   "image": "https://jaayalmalii.khalam.app/img/peugeot-308.jpg",
-   "whatsapp": "https://wa.me/221770000009?text=Bonjour,%20je%20vous%20contacte%20pour%20votre%20annonce%20Jaayal%20Ma%20Lii%20:%20Peugeot%20308%202016%20diesel",
-   "sous": "Voitures",
-   "fenetre": "vehicules",
-   "etat": "D'occasion",
-   "details": {
-    "Marque": "Peugeot",
-    "Année": "2016",
-    "Boîte": "Manuelle",
-    "Carburant": "Diesel"
-   },
    "urgent": false,
    "anonyme": false,
    "facture": "",
